@@ -1,4 +1,4 @@
-NOTE - all of these instructions are for local deployment, please visit the deployment page for all details regarding deployment development
+NOTE - all of these instructions are for local deployment, please visit the [deployment](https://github.com/fdolisy/TeamUp/wiki/Deployment) page for all details regarding deployment development
 
 ***
 ## Overview
