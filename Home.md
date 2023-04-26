@@ -5,7 +5,7 @@ Here you will find all necessary documentation (alongside our ReadMe) to further
 
 ***
 
-1. Frontend
-2. Server
-3. API Documentation
-4. Deployment
+1. Frontend - explains how to run the frontend locally
+2. [Server](https://github.com/fdolisy/TeamUp/wiki/Server) - explains how to run the server locally
+3. [API Documentation](https://github.com/fdolisy/TeamUp/wiki/API-Documentation) - explains the API routes and testing
+4. [Deployment](https://github.com/fdolisy/TeamUp/wiki/Deployment) - explains how to deploy
