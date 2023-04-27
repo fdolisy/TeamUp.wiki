@@ -6,19 +6,18 @@
 
 Currently, the server and frontend are running on this server, any code changes on either will require a new deployment
 
-1. Pull all code changes using `git pull`
-
 ## Dealing with Frontend Code Changes
-1. `cd client`
-2. pull down your change - `git pull`
-2. `npm install` -installs any potential new dependencies
-3. FINISH
+1. Pull all code changes using `git pull`
+2. `cd client`
+3. pull down your change - `git pull`
+4. `npm install` -installs any potential new dependencies
+5. FINISH
 
 ## Dealing with Server Code Changes
-1. `cd server`
-2. run `pm2 stop TeamUp` - to stop the server from running
+1. run `pm2 stop TeamUp` - to stop the server from running
 2. pull down your change - `git pull`
-2. `npm install` -installs any potential new dependencies
-2. to test your change without keeping it running - `npm run app` (recommended to test before deploying)
+3. `cd server`
+4. `npm install` -installs any potential new dependencies
+5. to test your change without keeping it running - `npm run app` (recommended to test before deploying)
 6. to deploy your change - `pm2 start app.js --name TeamUp`
 7. To ensure the background process is running, run `pm2 status` and you should see `TeamUp` in green, otherwise its not running
