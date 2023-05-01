@@ -5,3 +5,4 @@
 4) More specific queries/ manipulations can be found with [MongoDB terminal documentation](https://www.mongodb.com/docs/mongodb-shell/run-commands/).
 
 # Schema
+
