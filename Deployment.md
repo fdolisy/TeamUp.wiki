@@ -5,6 +5,7 @@
 4. To access the code base, `cd TeamUp`
 
 Currently, the server and frontend are running on this server, any code changes on either will require a new deployment
+*** As of right now you cannot pull from master for deployment, only pull from the deployment branch ***
 
 ## Dealing with Frontend Code Changes
 1. Pull all code changes using `git pull`
