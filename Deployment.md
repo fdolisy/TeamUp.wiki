@@ -13,7 +13,7 @@ Currently, the server and frontend are running on this server, any code changes 
 3. pull down your change - `git pull`
 4. `npm install` -installs any potential new dependencies
 5. in `package.js` ensure these lines are correct and present - 
-  "homepage": "http://csa-4485-02.utdallas.edu/",`
+  "homepage": "http://csa-4485-02.utdallas.edu"`
 6. For all routes in the `pages` and `components` directories, ensure they are not hardcoded to localhost, if they are, update them to have the correct URL - THIS IS VERY IMPORTANT, do not overlook this step, otherwise pages and buttons will not route correctly
 7. Once you have updated all necessary code changes, `cd client`
 8. Delete all build files in /var/www/html/ - `sudo rm -rf /var/www/html/*`
